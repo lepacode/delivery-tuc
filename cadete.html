@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <title>A domicilio</title>
+    <style>
+        .pedido {
+            /* Navegadores modernos */
+            position: sticky;
+            /* Para compatibilidad con Safari */
+            position: -webkit-sticky;
+            top: 2em;
+            z-index: 100;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header__contenedor">
+            <img class="header__logo" src="assets/vectores/logo.svg" alt="">
+            <h4 class="header__eslogan">Si no probaste nuestras Milas <br><span class="eslogan__span">No sos
+                    tucumano</span></h4>
+        </div>
+        <div class="header__borde">
+            <svg viewBox="0 0 500 50" preserveAspectRatio="none">
+                <path d="M0,0 L250,50 L500,0 Z" class="borde-svg"></path>
+            </svg>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="categorias">
+
+            <div class="categorias__contenedor">
+                <div class="categoria__item" id="milanesas">MILANESAS</div>
+                <div class="categoria__item" id="hamburguesas">HAMBURGUESAS</div>
+                <div class="categoria__item" id="bebidasSinAlcohol">BEBIDAS sin alchohol</div>
+                <div class="categoria__item" id="bebidasConAlcohol">BEBIDAS con alcohol</div>
+            </div>
+
+        </section>
+
+        <a href="pedido.html" class="pedido">
+            <div class="pedido__item">
+                <img class="pedido__dedo" src="assets/vectores/dedo.svg" alt="Icono de dedo señalando">
+                <span class="pedido__texto">Sin pedidos aún</span>
+            </div>
+        </a>
+
+        <section class="cards">
+
+            <div class="cards__container">
+
+
+                <div class="card__item" id="milanesas">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/mila1.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Sandwich de Milanesa <br> Común</h4>
+                        <p class="card__descripcion">Mila clásica con tomate, lechuga y aderezo</p>
+                        <div class="card__precio">$5.400</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+
+                <div class="card__item" id="milanesas">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/mila2.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Sandwich de Milanesa <br> Súper</h4>
+                        <p class="card__descripcion">Mila con jamón, queso, tomate, lechuga y aderezo</p>
+                        <div class="card__precio">$6.500</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+                <div class="card__item" id="milanesas">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/mila3.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Sandwich de Lomito</h4>
+                        <p class="card__descripcion">Lomo tierno con jamón, queso, huevo, tomate, lechuga y aderezo</p>
+                        <div class="card__precio">$8.400</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+                <div class="card__item" id="hamburguesas">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/hamburguesa1.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Hamburguesa Común</h4>
+                        <p class="card__descripcion">hamburguesa de Carne, tomate, lechuga y aderezo.</p>
+                        <div class="card__precio">$4.500</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+
+                <div class="card__item" id="hamburguesas">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/hamburguesa3.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Hamburguesa Especial</h4>
+                        <p class="card__descripcion">hamburguesa de Carne, queso, tomate, lechuga y aderezo.</p>
+                        <div class="card__precio">$5.600</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+
+                <div class="card__item" id="hamburguesas">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/hamburguesa2.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Milanesa Común Milanesa Común</h4>
+                        <p class="card__descripcion">hamburguesa de Carne, queso, jamón, huevo, tomate, lechuga, aderezo
+                            y cheddar</p>
+                        <div class="card__precio">$6.500</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+
+                <div class="card__item" id="bebidasSinAlcohol">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/gaseosa1.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Gaseosa Coca cola 500cc</h4>
+                        <p class="card__descripcion">Gaseosa Coca Cola 500cc, fresca para acompañar tu comida</p>
+                        <div class="card__precio">$1.500</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+                <div class="card__item" id="bebidasSinAlcohol">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/gaseosa2.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Gaseosa Pepsi 500cc</h4>
+                        <p class="card__descripcion">Gaseosa Pepsi 500cc, ideal para tus pedidos</p>
+                        <div class="card__precio">$1.400</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+                <div class="card__item" id="bebidasSinAlcohol">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/gaseosa3.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Gaseosa Fanta 500cc</h4>
+                        <p class="card__descripcion">Gaseosa Fanta 500cc, sabor naranja para refrescar tu pedido</p>
+                        <div class="card__precio">$1.300</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+                <div class="card__item" id="bebidasConAlcohol">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/alcohol1.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Cerveza Quilmes 473ml</h4>
+                        <p class="card__descripcion">Cerveza Quilmes 473ml, bien fría para acompañar tu comida</p>
+                        <div class="card__precio">$2.800</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+                <div class="card__item" id="bebidasConAlcohol">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/alcohol2.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Cerveza Budweiser 473ml</h4>
+                        <p class="card__descripcion">Cerveza Budweiser 473ml, para disfrutar con tu
+                            pedido</p>
+                        <div class="card__precio">$2.100</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+                <div class="card__item" id="bebidasConAlcohol">
+
+                    <div class="card_parte1">
+                        <img class="card__img" src="assets/imagenes/alcohol3.webp" alt="">
+                        <img class="card__forma" src="assets/vectores/forma.svg" alt="">
+
+                    </div>
+
+                    <div class="card__parte2">
+                        <h4 class="card__title">Cerveza Stella Artois 473ml</h4>
+                        <p class="card__descripcion">Cerveza Stella Artois 473ml, sabor ideal para tus
+                            comidas</p>
+                        <div class="card__precio">$3.500</div>
+                        <button class="card__cta">AGREGAR A MI PEDIDO</button>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__copy">&copy; 2025 todos los derechos reservados</p>
+    </footer>
+
+    <!-- ========= LIGHTBOX / MODAL ========= -->
+    <div id="lightbox-overlay" class="lightbox-overlay hidden">
+        <div class="lightbox-content">
+            <h3 class="lightbox__title"></h3>
+
+            <div class="quantity-selector">
+                <button class="quantity-btn" id="btn-decrement">-</button>
+                <input type="number" id="quantity-input" value="0" min="0" readonly>
+                <button class="quantity-btn" id="btn-increment">+</button>
+            </div>
+
+            <label for="preparation-notes" class="lightbox__label">Dinos como quieres que te lo preparemos</label>
+            <textarea id="preparation-notes" class="lightbox__textarea" rows="4"
+                placeholder="Ej: Sin mayonesa, sin lechuga, etc..."></textarea>
+
+            <div class="lightbox__actions">
+                <button class="lightbox__btn" id="btn-cancel">Cancelar</button>
+                <button class="lightbox__btn" id="btn-accept">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========= VALIDATION ALERT MODAL ========= -->
+    <div id="validation-alert" class="alert-overlay hidden">
+        <div class="alert-content">
+            <p id="alert-message" class="alert-message"></p>
+            <button id="alert-ok-btn" class="alert-btn">Entendido</button>
+        </div>
+    </div>
+
+
+    <!-- ========= BLUR BACKDROP FOR TOAST ========= -->
+    <div id="toast-backdrop" class="toast-backdrop hidden"></div>
+
+    <!-- ========= SUCCESS TOAST / NOTIFICATION ========= -->
+    <div id="success-toast" class="success-toast hidden">
+        <svg viewBox="0 0 24 24" class="toast-icon">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"></path>
+        </svg>
+        <span class="toast-message">¡Agregado al pedido!</span>
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

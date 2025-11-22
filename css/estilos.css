@@ -1,0 +1,546 @@
+:root {
+    /* Pila de fuentes moderna y segura para sistemas */
+    --font-navegador: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+
+body {
+    font-family: var(--font-navegador);
+}
+
+.header {
+    background-color: #f7e571;
+    position: relative;
+    padding: 1em 0;
+    height: 12dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    width: clamp(100px, 90%, 1400px);
+    margin: 0 auto;
+}
+
+.header__logo {
+    width: 90px;
+}
+
+.header__eslogan {
+    text-align: center;
+    color: #46422e;
+    font-size: .95rem;
+    line-height: 1.7;
+
+}
+
+.eslogan__span {
+    text-transform: uppercase;
+    color: #353013;
+
+}
+
+
+
+.header__borde {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: translateY(99%);
+}
+
+.header__borde svg {
+    display: block;
+    width: 100%;
+    height: 50px;
+}
+
+.borde-svg {
+    fill: #f7e571;
+}
+
+/* ------------------- CATEGORIAS -------------------- */
+
+.categorias {
+    margin-top: 70px;
+}
+
+.categorias__contenedor {
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    width: clamp(100px, 95%, 800px);
+    margin: 0 auto;
+}
+
+.categoria__item {
+    flex-basis: 130px;
+    max-width: 180px;
+    flex-grow: 1;
+    height: 3em;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: .7em;
+    background: linear-gradient(#F07F19, #E52328);
+    color: #fff;
+    font-size: .85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ------------------ carrito ----------------------------- */
+
+.pedido {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3.5em;
+    border-radius: 1em 0 0 1em;
+    width: 150px;
+    background-color: #c42525;
+    box-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff, 0 0 5px #fff, 0 0 5px #fff, 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff, 0 0 5px #fff, 0 0 5px #fff, 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff, 0 0 5px #fff, 0 0 5px #fff;
+    color: #fff;
+    font-size: .85rem;
+    margin-left: auto;
+    margin-right: 0;
+    margin-top: 2em;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    /* Aseguramos que no haya subrayado */
+}
+
+.pedido__item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    /* Espacio entre el dedo y el texto */
+}
+
+.pedido__dedo {
+    width: 35px;
+    position: absolute;
+    left: -1.5em;
+
+    /* Nombre | Duración | Iteración | Suavizado */
+    animation: moverDedo 1s infinite ease-in-out;
+}
+
+@keyframes moverDedo {
+
+    0%,
+    100% {
+        /* Posición original */
+        transform: translateX(0);
+    }
+
+    50% {
+        /* Se mueve 5px a la derecha (ajusta este valor si quieres que se mueva más) */
+        transform: translateX(5px);
+    }
+}
+
+/* ------------------ cards ------------------------------ */
+
+
+.cards {
+    margin-top: 2em;
+}
+
+.cards__container {
+    width: clamp(100px, 90%, 800px);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2em;
+}
+
+.card__item {
+    flex-basis: 300px;
+    max-width: 350px;
+    flex-grow: 1;
+
+    display: flex;
+
+    border: 1px solid #dc9a54;
+    border-radius: 1em;
+    background-color: #fff6e8;
+
+}
+
+.card_parte1 {
+    width: 35%;
+    border-radius: 1em 0 0 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.card__img {
+    width: 100%;
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 0 5px #00000095);
+}
+
+.card__forma {
+    display: flex;
+    z-index: 1;
+    width: clamp(80px, 50%, 50px);
+    position: absolute;
+    opacity: .5;
+}
+
+.circulo {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    background-color: #e58723;
+    position: absolute;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.circulo2 {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border: 1px solid #e58723;
+    background-color: #fff;
+
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+
+}
+
+
+.card__parte2 {
+    width: 65%;
+    border-radius: 0 1em 1em 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card__title {
+    font-size: .9rem;
+    padding: 0 1em;
+    margin: 0 auto;
+    height: 2.5em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: .7em 0;
+    color: #3c371c;
+
+}
+
+.card__descripcion {
+    font-size: .8rem;
+    color: #423e25;
+    padding: 0 1em;
+    margin: 0 auto .7em;
+}
+
+.card__precio {
+    background-color: #F4BD19;
+    color: #000;
+    font-weight: 600;
+    padding: .3em 1.5em;
+    border-radius: .5em;
+}
+
+.card__cta {
+    background-color: #E52328;
+    color: #fff;
+    font-weight: 600;
+    padding: .5em .5em;
+    border-radius: .5em;
+    font-size: .9rem;
+    margin: .5em auto 1em;
+    border: none;
+    cursor: pointer;
+}
+
+/* ------------------ LIGHTBOX (MODAL) ------------------------------ */
+
+.lightbox-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.lightbox-overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.lightbox-content {
+    background-color: #fff;
+    padding: 2em;
+    border-radius: 1em;
+    width: clamp(300px, 90%, 450px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.lightbox__title {
+    font-size: 1.2rem;
+    color: #3c371c;
+    margin: 0;
+}
+
+.quantity-selector {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5em;
+    margin: .5em 0;
+}
+
+.quantity-btn {
+    background-color: #F07F19;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#quantity-input {
+    width: 60px;
+    height: 40px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: 1px solid #ccc;
+    border-radius: .5em;
+    /* Oculta las flechas por defecto del input number */
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.lightbox__label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #423e25;
+    background-color: #f6dbc3;
+    padding: .5em 1em;
+    border-radius: 1em;
+}
+
+.lightbox__textarea {
+    width: 100%;
+    padding: .5em;
+    border-radius: .5em;
+    border: 1px solid #ccc;
+    font-family: var(--font-navegador);
+    resize: vertical;
+}
+
+.lightbox__actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 1em;
+}
+
+.lightbox__btn {
+    flex-grow: 1;
+    padding: .8em 1em;
+    border-radius: .5em;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: .9rem;
+}
+
+/* Clase de utilidad para ocultar elementos desde JS */
+.hidden {
+    display: none !important;
+}
+
+
+#btn-cancel {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+#btn-accept {
+    background-color: #E52328;
+    color: #fff;
+}
+
+/* ------------------ SUCCESS TOAST ------------------------------ */
+
+.toast-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.1);
+    /* Un velo muy sutil */
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    /* Para compatibilidad con Safari */
+    z-index: 1999;
+    /* Justo debajo del toast */
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.toast-backdrop.show {
+    opacity: 1;
+}
+
+.toast-backdrop.hidden {
+    opacity: 0;
+    pointer-events: none;
+    /* Esto es crucial para permitir clics a través de él */
+}
+
+.success-toast {
+    position: fixed;
+    /* Posición inicial: Abajo, fuera de la pantalla */
+    top: 110%;
+    left: 50%;
+
+    /* Solo centramos horizontalmente al inicio */
+    transform: translateX(-50%);
+    background-color: #28a745;
+    /* Verde éxito */
+    color: white;
+    padding: 1.5em 20px;
+    border-radius: 50px;
+    /* Forma de píldora */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    z-index: 2000;
+    width: 250px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    /* Animamos la propiedad 'top' para el movimiento vertical */
+    transition: top 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.success-toast.show {
+    /* Posición final: Sube hasta el centro de la pantalla */
+    top: 50%;
+}
+
+.success-toast.hidden {
+    /* Ocultamos completamente el elemento cuando no está activo */
+    opacity: 0;
+    pointer-events: none;
+}
+
+.toast-icon {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+/* ------------------ VALIDATION ALERT ------------------------------ */
+
+.alert-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+    /* Por encima de todo lo demás */
+    opacity: 1;
+    transition: opacity 0.2s ease;
+}
+
+.alert-overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.alert-content {
+    background-color: #fff;
+    padding: 2em;
+    border-radius: 1em;
+    width: clamp(280px, 85%, 400px);
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+.alert-message {
+    font-size: 1.1rem;
+    color: #333;
+    margin: 0 0 1.5em;
+}
+
+.alert-btn {
+    background-color: #F07F19;
+    /* Naranja consistente */
+    color: white;
+    border: none;
+    padding: .8em 2em;
+    border-radius: .5em;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* ------------------ FOOTER ------------------------------ */
+
+.footer {
+    margin-top: 8em;
+    padding: 2em 1em;
+    background-color: #cc1a1a;
+    /* Color oscuro de la paleta del header */
+    color: #f7e571;
+    /* Color claro de la paleta del header */
+    text-align: center;
+}
+
+.footer__copy {
+    margin: 0;
+    font-size: 0.9rem;
+}

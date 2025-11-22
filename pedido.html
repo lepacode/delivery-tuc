@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/pedido.css">
+    <title>Historial de Pedido</title>
+    <style>
+
+    </style>
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <a href="cadete.html" class="btn_back">&lt; Volver al Menú</a>
+    <div class="order_container">
+        <header class="order_header">
+            <h1 class="order_header_title">Mi Pedido</h1>
+        </header>
+
+        <!-- Contenedor dinámico de items -->
+        <div id="js_order_list" class="order_list">
+            <!-- Los items se renderizan aquí vía JS -->
+        </div>
+
+        <footer class="order_footer">
+            <div class="summary_row">
+                <span class="summary_label">Total:</span>
+                <span id="js_total_display" class="summary_total">$0</span>
+            </div>
+            <button id="js_btn_finalize" class="btn_finalize">
+                FINALIZAR PEDIDO
+            </button>
+        </footer>
+    </div>
+
+    <!-- ========= LIGHTBOX DE DATOS DE ENTREGA ========= -->
+    <div id="delivery-info-lightbox" class="lightbox-overlay hidden">
+        <div class="lightbox-content">
+            <h3 class="lightbox-title">Datos para la entrega</h3>
+
+            <label for="recipient-name" class="lightbox-label">Nombre de quien recibe</label>
+            <input type="text" id="recipient-name" class="lightbox-input">
+
+            <label for="recipient-address" class="lightbox-label">Dirección exacta</label>
+            <input type="text" id="recipient-address" class="lightbox-input" placeholder="Ej. Avenida Roca 1654">
+
+            <div class="lightbox-actions">
+                <button id="btn-delivery-cancel" class="lightbox-btn-secondary">Cancelar</button>
+                <button id="btn-delivery-accept" class="lightbox-btn-primary">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========= LIGHTBOX DE CARGA DE UBICACIÓN ========= -->
+    <div id="location-loading-lightbox" class="lightbox-overlay hidden">
+        <div class="lightbox-content">
+            <div class="spinner"></div>
+            <p class="lightbox-title">Obteniendo tu ubicación...</p>
+        </div>
+    </div>
+
+    <!-- ========= LIGHTBOX DE PERMISO DE UBICACIÓN ========= -->
+    <div id="location-permission-lightbox" class="lightbox-overlay hidden">
+        <div class="lightbox-content">
+            <h3 class="lightbox-title">Permiso de Ubicación Requerido</h3>
+            <p style="text-align: center; line-height: 1.5;">Para que el repartidor pueda encontrarte, necesitamos tu
+                ubicación. <br><br><strong>Debes aceptar compartir tu ubicación para finalizar el pedido.</strong></p>
+            <div class="lightbox-actions">
+                <button id="btn-permission-cancel" class="lightbox-btn-secondary">Cancelar</button>
+                <button id="btn-permission-accept" class="lightbox-btn-primary">Aceptar y Continuar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========= LIGHTBOX DE CONFIRMACIÓN PARA ELIMINAR ========= -->
+    <div id="delete-confirm-lightbox" class="lightbox-overlay hidden">
+        <div class="lightbox-content">
+            <h3 class="lightbox-title">Confirmar Eliminación</h3>
+            <p id="delete-confirm-message" style="text-align: center; line-height: 1.5;">
+                ¿Estás seguro de que deseas eliminar este producto del pedido?
+            </p>
+            <div class="lightbox-actions">
+                <button id="btn-delete-cancel" class="lightbox-btn-secondary">Cancelar</button>
+                <button id="btn-delete-confirm" class="lightbox-btn-primary">Eliminar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/pedido.js"></script>
+</body>
+
+</html>
